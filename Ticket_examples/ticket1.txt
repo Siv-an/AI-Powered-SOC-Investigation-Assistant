@@ -1,0 +1,15 @@
+Incident #: 74648
+
+Description
+Nanocore Checkin Pattern
+
+Analysis
+Source IP 189.69.195.63 was logged communicating with destination IP 166.117.110.61 over port 30311/TCP. This traffic matched a signature for a Nanocore Checkin Pattern.
+
+Recommendations
+Please investigate and remediate appropriately. If this traffic is expected or authorized, please confirm the nature of this traffic.
+
+Supporting Details:
+First Seen: 2025-10-18 12:31:00 UTC
+
+Affected Host IP: 189.69.195.63

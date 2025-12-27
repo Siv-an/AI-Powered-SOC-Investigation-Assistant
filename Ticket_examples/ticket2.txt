@@ -1,0 +1,19 @@
+Incident #: 18394649
+
+Description
+W32/BitCoinMiner.MultiThreat Subscribe/Authorize Stratum Protocol Message
+
+Analysis
+Source IP 216.68.184.83 was logged communicating with destination IP 149.56.27.47 over destination port 3956/TCP. Network traffic matched the signature: W32/BitCoinMiner.MultiThreat Subscribe/Authorize Stratum Protocol Message.
+
+A JSON Stratum mining protocol message (Subscribe or Authorize) was observed being sent from the source IP to the destination IP.
+
+Reference:
+hxxps://en.bitcoin.it/wiki/Stratum_mining_protocol
+
+Stratum is a protocol used by coin mining applications to perform group cryptocurrency mining.
+
+Supporting Details:
+First Seen: 2025-10-22 18:48:22 UTC
+
+Affected Host IP: 216.68.184.83
